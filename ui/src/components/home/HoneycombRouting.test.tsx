@@ -1,7 +1,8 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes, useNavigate } from 'react-router-dom';
 import { HoneycombGrid } from './HoneycombGrid';
-import { HoneycombHome, honeycombCells } from './HoneycombHome';
+import { HoneycombHome } from './HoneycombHome';
+import { honeycombCells } from '../../data/honeycomb';
 
 function LeaveHome() {
   const navigate = useNavigate();
@@ -20,7 +21,7 @@ test.each(['expand', 'vanish'])('routes after the %s transition', (mode) => {
       </Routes>
     </MemoryRouter>
   );
-  if (mode === 'vanish') fireEvent.click(screen.getByRole('button', { name: /transition/i }));
+  if (mode === 'expand') fireEvent.click(screen.getByRole('button', { name: /transition/i }));
   fireEvent.click(screen.getByRole('link', { name: /^timeline:/i }));
   expect(screen.queryByRole('heading', { name: 'Timeline destination' })).not.toBeInTheDocument();
   act(() => jest.advanceTimersByTime(mode === 'expand' ? 1500 : 2000));

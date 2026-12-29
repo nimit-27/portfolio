@@ -127,7 +127,8 @@ export function HoneycombGrid({ cells, className = '', selectedCellId = null, tr
       return;
     }
 
-    // navigate(cell.route);
+    // Grids without a transition handler navigate immediately.
+    navigate(cell.route);
   };
 
   return (
