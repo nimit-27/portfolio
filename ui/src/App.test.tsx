@@ -3,6 +3,7 @@ import App, { portfolioPages } from './App';
 
 test('renders creative homepage navigation', () => {
   render(<App />);
+  expect(screen.getByAltText("Nimit in a black kurta")).toHaveAttribute("src", "/self/nimz_black_kurta.png");
   expect(screen.getByText(/creative developer/i)).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /timeline/i })).toBeInTheDocument();
 });

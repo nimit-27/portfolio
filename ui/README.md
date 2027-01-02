@@ -3,8 +3,8 @@
 Edit [src/data/hexagons.json](src/data/hexagons.json) and rebuild to publish changes.
 
 - Each entry in `home` needs a unique `id` and a free zero-based `row` and `column`. Choose a `tone` of `gold`, `violet`, `blue`, `mint`, or `ember`.
-- Use `icon` for a symbol or pair `imageSrc` with `imageAlt` for a photo. Paths start at the public folder, so `public/self/photo.png` becomes `/self/photo.png`.
-- To link a cell, give it a unique `route` such as `/projects`, a shared `title`, a homepage `subtitle`, and a destination `description`. The app registers the route automatically. Omit `route` for a static cell.
+- Use `data.icon` for a symbol or pair `data.image.src` with `data.image.alt` for a photo. Paths start at the public folder, so `public/self/photo.png` becomes `/self/photo.png`.
+- To link a cell, give it a unique `route` such as `/projects`, a shared `data.title`, a homepage `data.subtitle`, and a destination `data.description`. The app registers the route automatically. Omit `route` for a static cell.
 - Change `pageTitle` and `pageDecorations` to adjust the shared destination layout. Edit `notFound` for unknown URLs.
 
 # Getting Started with Create React App

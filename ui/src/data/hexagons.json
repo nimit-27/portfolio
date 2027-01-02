@@ -4,333 +4,427 @@
       "id": "spark-00",
       "row": 0,
       "column": 0,
-      "icon": "✦",
-      "tone": "blue"
+      "tone": "blue",
+      "data": {
+        "icon": "✦"
+      }
     },
     {
       "id": "spark-0",
       "row": 0,
       "column": 1,
-      "imageSrc": "/self/nimz_black_kurta.png",
-      "imageAlt": "Nimit in a black kurta",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "image": {
+          "src": "/self/nimz_black_kurta.png",
+          "alt": "Nimit in a black kurta"
+        }
+      }
     },
     {
       "id": "spark-01",
       "row": 0,
       "column": 2,
-      "icon": "◇",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◇"
+      }
     },
     {
       "id": "timeline",
       "row": 0,
       "column": 3,
-      "title": "Timeline",
-      "subtitle": "Scroll through the story",
       "route": "/timeline",
-      "icon": "✦",
       "tone": "gold",
-      "description": "Scroll through the story from the latest chapter backward."
+      "data": {
+        "title": "Timeline",
+        "subtitle": "Scroll through the story",
+        "description": "Scroll through the story from the latest chapter backward.",
+        "icon": "✦"
+      }
     },
     {
       "id": "spark-02",
       "row": 0,
       "column": 4,
-      "icon": "✺",
-      "tone": "ember"
+      "tone": "ember",
+      "data": {
+        "icon": "✺"
+      }
     },
     {
       "id": "spark-1",
       "row": 0,
       "column": 5,
-      "icon": "◌",
-      "tone": "blue"
+      "tone": "blue",
+      "data": {
+        "icon": "◌"
+      }
     },
     {
       "id": "spark-03",
       "row": 0,
       "column": 6,
-      "icon": "✧",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "icon": "✧"
+      }
     },
     {
       "id": "spark-04",
       "row": 0,
       "column": 7,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "spark-05",
       "row": 0,
       "column": 8,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "spark-06",
       "row": 0,
       "column": 9,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "spark-07",
       "row": 0,
       "column": 10,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "about",
       "row": 1,
       "column": 0,
-      "title": "About",
-      "subtitle": "Motives and methods",
       "route": "/about",
-      "icon": "◎",
       "tone": "mint",
-      "description": "Motives, methods, and the story behind the work."
+      "data": {
+        "title": "About",
+        "subtitle": "Motives and methods",
+        "description": "Motives, methods, and the story behind the work.",
+        "icon": "◎"
+      }
     },
     {
       "id": "spark-10",
       "row": 1,
       "column": 1,
-      "icon": "✹",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "icon": "✹"
+      }
     },
     {
       "id": "centerpiece",
       "row": 1,
       "column": 2,
-      "title": "Nimit Jain",
-      "subtitle": "Creative developer",
-      "icon": "⬡",
-      "tone": "ember"
+      "tone": "ember",
+      "data": {
+        "title": "Nimit Jain",
+        "subtitle": "Creative developer",
+        "icon": "⬡"
+      }
     },
     {
       "id": "spark-11",
       "row": 1,
       "column": 3,
-      "imageSrc": "/self/nimz_laughing_left_profile.png",
-      "imageAlt": "Nimit laughing in profile",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "image": {
+          "src": "/self/nimz_laughing_left_profile.png",
+          "alt": "Nimit laughing in profile"
+        }
+      }
     },
     {
       "id": "projects",
       "row": 1,
       "column": 4,
-      "title": "Projects",
-      "subtitle": "Built and shipped things",
       "route": "/projects",
-      "icon": "▣",
       "tone": "blue",
-      "description": "Built and shipped things, collected in one place."
+      "data": {
+        "title": "Projects",
+        "subtitle": "Built and shipped things",
+        "description": "Built and shipped things, collected in one place.",
+        "icon": "▣"
+      }
     },
     {
       "id": "spark-12",
       "row": 1,
       "column": 5,
-      "icon": "✧",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "✧"
+      }
     },
     {
       "id": "spark-2",
       "row": 1,
       "column": 6,
-      "icon": "✺",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "icon": "✺"
+      }
     },
     {
       "id": "spark-3",
       "row": 1,
       "column": 7,
-      "icon": "✺",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "icon": "✺"
+      }
     },
     {
       "id": "spark-4",
       "row": 1,
       "column": 8,
-      "icon": "✺",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "icon": "✺"
+      }
     },
     {
       "id": "spark-20",
       "row": 2,
       "column": 0,
-      "icon": "◇",
-      "tone": "blue"
+      "tone": "blue",
+      "data": {
+        "icon": "◇"
+      }
     },
     {
       "id": "artworks",
       "row": 2,
       "column": 1,
-      "title": "Artworks",
-      "subtitle": "Visual experiments",
       "route": "/artworks",
-      "icon": "◐",
       "tone": "violet",
-      "description": "Visual experiments, sketches, and creative systems."
+      "data": {
+        "title": "Artworks",
+        "subtitle": "Visual experiments",
+        "description": "Visual experiments, sketches, and creative systems.",
+        "icon": "◐"
+      }
     },
     {
       "id": "spark-21",
       "row": 2,
       "column": 2,
-      "icon": "✹",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "icon": "✹"
+      }
     },
     {
       "id": "resume",
       "row": 2,
       "column": 3,
-      "title": "Resume",
-      "subtitle": "Experience at a glance",
       "route": "/resume",
-      "icon": "↗",
       "tone": "mint",
-      "description": "Experience, skills, and highlights at a glance."
+      "data": {
+        "title": "Resume",
+        "subtitle": "Experience at a glance",
+        "description": "Experience, skills, and highlights at a glance.",
+        "icon": "↗"
+      }
     },
     {
       "id": "spark-22",
       "row": 2,
       "column": 4,
-      "icon": "✦",
-      "tone": "ember"
+      "tone": "ember",
+      "data": {
+        "icon": "✦"
+      }
     },
     {
       "id": "contact",
       "row": 2,
       "column": 5,
-      "title": "Contact",
-      "subtitle": "Start a conversation",
       "route": "/contact",
-      "icon": "✉",
       "tone": "ember",
-      "description": "A starting point for conversations and collaborations."
+      "data": {
+        "title": "Contact",
+        "subtitle": "Start a conversation",
+        "description": "A starting point for conversations and collaborations.",
+        "icon": "✉"
+      }
     },
     {
       "id": "spark-23",
       "row": 2,
       "column": 6,
-      "icon": "◌",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "icon": "◌"
+      }
     },
     {
       "id": "resume-2",
       "row": 2,
       "column": 7,
-      "icon": "◌",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "icon": "◌"
+      }
     },
     {
       "id": "spark-24",
       "row": 2,
       "column": 8,
-      "icon": "◌",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "icon": "◌"
+      }
     },
     {
       "id": "spark-25",
       "row": 2,
       "column": 9,
-      "icon": "◌",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "icon": "◌"
+      }
     },
     {
       "id": "spark-30",
       "row": 3,
       "column": 0,
-      "imageSrc": "/self/nimz_standing_arms_crossed.png",
-      "imageAlt": "Nimit standing with arms crossed",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "image": {
+          "src": "/self/nimz_standing_arms_crossed.png",
+          "alt": "Nimit standing with arms crossed"
+        }
+      }
     },
     {
       "id": "spark-31",
       "row": 3,
       "column": 1,
-      "icon": "✧",
-      "tone": "blue"
+      "tone": "blue",
+      "data": {
+        "icon": "✧"
+      }
     },
     {
       "id": "spark-39",
       "row": 3,
       "column": 2,
-      "icon": "✹",
-      "tone": "blue"
+      "tone": "blue",
+      "data": {
+        "icon": "✹"
+      }
     },
     {
       "id": "spark-32",
       "row": 3,
       "column": 3,
-      "icon": "◇",
-      "tone": "gold"
+      "tone": "gold",
+      "data": {
+        "icon": "◇"
+      }
     },
     {
       "id": "spark-38",
       "row": 3,
       "column": 4,
-      "imageAlt": "Nimit portrait in a honeycomb cell",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "image": {
+          "alt": "Nimit portrait in a honeycomb cell"
+        }
+      }
     },
     {
       "id": "spark-33",
       "row": 3,
       "column": 5,
-      "icon": "✦",
-      "tone": "ember"
+      "tone": "ember",
+      "data": {
+        "icon": "✦"
+      }
     },
     {
       "id": "spark-34",
       "row": 3,
       "column": 6,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "spark-35",
       "row": 3,
       "column": 7,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "spark-36",
       "row": 3,
       "column": 8,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     },
     {
       "id": "spark-37",
       "row": 3,
       "column": 9,
-      "icon": "◈",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◈"
+      }
     }
   ],
   "pageTitle": {
     "id": "title",
     "row": 0,
     "column": 0,
-    "icon": "⬡",
-    "tone": "gold"
+    "tone": "gold",
+    "data": {
+      "icon": "⬡"
+    }
   },
   "pageDecorations": [
     {
       "id": "spark-left",
       "row": 0,
       "column": 1,
-      "icon": "✦",
-      "tone": "violet"
+      "tone": "violet",
+      "data": {
+        "icon": "✦"
+      }
     },
     {
       "id": "spark-right",
       "row": 1,
       "column": 0,
-      "icon": "◇",
-      "tone": "mint"
+      "tone": "mint",
+      "data": {
+        "icon": "◇"
+      }
     }
   ],
   "notFound": {

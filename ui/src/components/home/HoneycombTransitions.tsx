@@ -8,8 +8,8 @@ type HoneycombTransitionProps = {
 };
 
 function TransitionPagePreview({ activeCell }: HoneycombTransitionProps) {
-  const title = activeCell?.title ?? 'Portfolio';
-  const subtitle = activeCell?.subtitle ?? 'Selected section';
+  const title = activeCell?.data.title ?? 'Portfolio';
+  const subtitle = activeCell?.data.subtitle ?? 'Selected section';
 
   return (
     <article className="honeycomb-transition-page" aria-live="polite">
