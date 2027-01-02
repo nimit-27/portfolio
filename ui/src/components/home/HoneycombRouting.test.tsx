@@ -28,7 +28,7 @@ test.each(['expand', 'vanish'])('routes after the %s transition', (mode) => {
   expect(screen.getByRole('heading', { name: 'Timeline destination' })).toBeInTheDocument();
 });
 
-test.each(honeycombCells.filter((cell) => cell.route))('routes $title using the grid fallback and keyboard', (cell) => {
+test.each(honeycombCells.filter((cell) => cell.route))('routes $data.title using the grid fallback and keyboard', (cell) => {
   render(
     <MemoryRouter>
       <Routes>

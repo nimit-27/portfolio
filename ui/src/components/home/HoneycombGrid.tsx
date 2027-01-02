@@ -6,12 +6,14 @@ export type HoneycombCell = {
   id: string;
   row: number;
   column: number;
-  title?: string;
-  subtitle?: string;
   route?: string;
-  icon?: string;
-  imageSrc?: string;
-  imageAlt?: string;
+  data: {
+    title?: string;
+    subtitle?: string;
+    description?: string;
+    icon?: string;
+    image?: { src?: string; alt: string };
+  };
   tone?: 'gold' | 'violet' | 'blue' | 'mint' | 'ember';
 };
 
@@ -138,7 +140,8 @@ export function HoneycombGrid({ cells, className = '', selectedCellId = null, tr
           {positionedCells.map((cell) => {
             const distance = hoveredCell ? cellDistance(cell, hoveredCell) : undefined;
             const reaction = distance === 0 ? 'active' : distance === 1 ? 'neighbor' : distance === 2 ? 'nearby' : 'idle';
-            const isNavigationCell = Boolean(cell.route && cell.title);
+            const { title, subtitle, icon, image } = cell.data;
+            const isNavigationCell = Boolean(cell.route && title);
             const direction = distance === 1 && hoveredCell ? getNeighborDirection(cell, hoveredCell) : 'none';
             const isSelected = selectedCellId === cell.id;
             const transitionClass = selectedCellId ? (isSelected ? 'is-selected' : 'is-dismissing') : '';
@@ -161,7 +164,7 @@ export function HoneycombGrid({ cells, className = '', selectedCellId = null, tr
                   } as React.CSSProperties
                 }
                 role={isNavigationCell ? 'link' : 'img'}
-                aria-label={isNavigationCell ? `${cell.title}: ${cell.subtitle}` : cell.imageAlt ?? `Decorative honeycomb cell row ${cell.row} column ${cell.column}`}
+                aria-label={isNavigationCell ? `${title}: ${subtitle}` : image?.alt ?? `Decorative honeycomb cell row ${cell.row} column ${cell.column}`}
                 tabIndex={isNavigationCell ? 0 : -1}
                 onMouseEnter={() => setHoveredCellId(cell.id)}
                 onClick={() => openRoute(cell)}
@@ -173,16 +176,16 @@ export function HoneycombGrid({ cells, className = '', selectedCellId = null, tr
                 }}
               >
                 <foreignObject x="-9.3" y="-8.9" width="18.6" height="17.8" className="honeycomb-grid__content-shell">
-                  <div className={`honeycomb-grid__content${cell.imageSrc ? ' honeycomb-grid__content--image' : ''}`}>
-                    {cell.imageSrc && (
-                      <img className="honeycomb-grid__self-image" src={cell.imageSrc} alt={cell.imageAlt ?? ''} />
+                  <div className={`honeycomb-grid__content${image?.src ? ' honeycomb-grid__content--image' : ''}`}>
+                    {image?.src && (
+                      <img className="honeycomb-grid__self-image" src={image.src} alt={image.alt} />
                     )}
                     <span className="honeycomb-grid__coordinate" aria-hidden="false">
                       {cell.row}.{cell.column}
                     </span>
-                    {cell.icon && <span className="honeycomb-grid__icon" aria-hidden="true">{cell.icon}</span>}
-                    {cell.title && <strong>{cell.title}</strong>}
-                    {cell.subtitle && <small>{cell.subtitle}</small>}
+                    {icon && <span className="honeycomb-grid__icon" aria-hidden="true">{icon}</span>}
+                    {title && <strong>{title}</strong>}
+                    {subtitle && <small>{subtitle}</small>}
                   </div>
                 </foreignObject>
               </Hexagon>

@@ -16,7 +16,7 @@ function toCell(cell: Omit<HoneycombCell, 'tone'> & { tone: string }): Honeycomb
 export const honeycombCells = content.home.map(toCell);
 
 // A route turns a home cell into a link and registers its destination in App.
-export const portfolioPages = content.home.flatMap(({ route, title, description }) => {
+export const portfolioPages = honeycombCells.flatMap(({ route, data: { title, description } }) => {
   if (!route) return [];
   if (!title || !description) throw new Error(`Missing title or description for ${route}`);
   return [{ path: route, title, description }];
@@ -24,8 +24,9 @@ export const portfolioPages = content.home.flatMap(({ route, title, description 
 
 // Every destination, including the missing-page view, shares this layout.
 export function buildPageHoneycombCells(page: PortfolioPage): HoneycombCell[] {
+  const header = toCell(content.pageTitle);
   return [
-    { ...toCell(content.pageTitle), title: page.title, subtitle: page.description },
+    { ...header, data: { ...header.data, title: page.title, subtitle: page.description } },
     ...content.pageDecorations.map(toCell),
   ];
 }
